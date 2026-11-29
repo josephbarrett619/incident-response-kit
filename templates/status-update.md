@@ -2,7 +2,7 @@
 
 Send this on the cadence the incident commander announced. Do not guess at numbers you do not have.
 
-Subject: [P-severity] [service or site] - [investigating / mitigating / mitigated / resolved]
+Subject: [P-severity] [service or site] : [investigating / mitigating / mitigated / resolved]
 
 - Time of this update (timezone):
 - Severity:

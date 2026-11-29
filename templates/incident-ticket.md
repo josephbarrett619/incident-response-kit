@@ -26,7 +26,7 @@ What is broken, in one or two sentences.
 
 ## Current actions
 
-- [ ] Owner - action - expected result
+- [ ] Owner, action, expected result
 
 ## Timeline
 
