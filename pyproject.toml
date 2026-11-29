@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incident-response-kit"
+version = "0.1.0"
+description = "Personal lab templates and a validator for incident runbooks and RCAs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Joseph Barrett" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+validate-rca = "incident_kit.validate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

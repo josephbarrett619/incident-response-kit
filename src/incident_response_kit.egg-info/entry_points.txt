@@ -1,0 +1,2 @@
+[console_scripts]
+validate-rca = incident_kit.validate:main
